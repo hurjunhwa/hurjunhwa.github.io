@@ -1,0 +1,31 @@
+{%- assign comma_parts = include.authors | split: ", " -%}
+{%- for comma_part in comma_parts -%}
+  {%- unless forloop.first -%}{{- ", " -}}{%- endunless -%}
+  {%- assign and_parts = comma_part | split: " and " -%}
+  {%- for raw_author in and_parts -%}
+    {%- unless forloop.first -%}{{- " and " -}}{%- endunless -%}
+    {%- assign token = raw_author | strip -%}
+    {%- assign prefix = "" -%}
+    {%- assign leading = token | slice: 0, 4 -%}
+    {%- if leading == "and " -%}
+      {%- assign prefix = "and " -%}
+      {%- assign token = token | remove_first: "and " | strip -%}
+    {%- endif -%}
+    {%- assign suffix = "" -%}
+    {%- assign last_char = token | slice: -1, 1 -%}
+    {%- if last_char == "*" or last_char == "†" -%}
+      {%- assign suffix = last_char -%}
+      {%- assign name_len = token | size | minus: 1 -%}
+      {%- assign clean_name = token | slice: 0, name_len | strip -%}
+    {%- else -%}
+      {%- assign clean_name = token -%}
+    {%- endif -%}
+    {%- assign author_url = site.data.coauthors[clean_name] -%}
+    {{- prefix -}}
+    {%- if author_url and author_url != "" -%}
+      <a class="coauthor" href="{{ author_url }}">{{ clean_name }}</a>{{- suffix -}}
+    {%- else -%}
+      {{- token -}}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}

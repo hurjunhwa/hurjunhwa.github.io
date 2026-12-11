@@ -31,6 +31,17 @@ a:hover {
   text-decoration: none;
 }
 
+a.coauthor {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.coauthor:focus,
+a.coauthor:hover {
+  color: #C06041;
+  text-decoration: none;
+}
+
 body,
 td,
 th,
