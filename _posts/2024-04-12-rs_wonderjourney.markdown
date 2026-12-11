@@ -14,4 +14,4 @@ paper: https://arxiv.org/abs/2312.03884
 project: https://kovenyu.com/WonderJourney
 code: https://github.com/KovenYu/WonderJourney
 ---
-
+Pairing LLMs, VLMs, and 3D synthesis extends scene generation from single scenes to continuous 3D journeys.

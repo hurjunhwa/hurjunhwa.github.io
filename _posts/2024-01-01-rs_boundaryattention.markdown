@@ -14,5 +14,4 @@ paper: https://arxiv.org/abs/2401.00935
 project: https://boundaryattention.github.io/
 code: https://github.com/google-research/scenic/tree/main/scenic/projects/boundary_attention
 ---
-
-
+Geometry-aware local attention lets boundary detection generalize directly from simple synthetic shapes to noisy photos.

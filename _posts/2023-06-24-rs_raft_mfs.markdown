@@ -12,6 +12,4 @@ venue: "IJCV"
 paper: https://doi.org/10.1007/s11263-023-01828-4
 arxiv: https://arxiv.org/abs/2205.01568
 ---
-For self-supervised monocular scene flow, our RAFT-backbone-based approach significantly improves the scene flow accuracy and even outperforms a semi-supervised method.
-
-
+Extending RAFT's recurrent optimizer to jointly update 3D motion and disparity lets self-supervised monocular scene flow surpass semi-supervised methods.

@@ -14,3 +14,4 @@ paper: https://openreview.net/pdf?id=SBPWnXhwjq
 project: https://cvlab-kaist.github.io/DiffTrack/
 code: https://github.com/cvlab-kaist/DiffTrack
 ---
+Specific 3D attention layers in video DiTs naturally encode temporal correspondence usable for zero-shot tracking.

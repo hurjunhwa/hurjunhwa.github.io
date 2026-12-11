@@ -14,3 +14,4 @@ paper: https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Telling_Left_
 project: https://telling-left-from-right.github.io/
 code: https://github.com/Junyi42/geoaware-sc
 ---
+Vision foundation models often miss 3D orientation, and simple geometry cues substantially improve semantic correspondence.

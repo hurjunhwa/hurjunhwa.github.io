@@ -16,4 +16,4 @@ supp: https://sd-complements-dino.github.io/sd_dino_files/Appendix.pdf
 code: https://github.com/Junyi42/sd-dino
 
 ---
-
+SD's spatial precision and DINOv2's semantics complement each other, unlocking strong zero-shot correspondence by simple fusion.

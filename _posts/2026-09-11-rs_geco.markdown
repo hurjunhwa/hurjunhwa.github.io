@@ -14,5 +14,4 @@ paper: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4377.pdf
 project: https://geco-geoconsistency.github.io/
 code: https://github.com/ShixuanGu/GeCo
 ---
-
-
+Geometric consistency in generated videos can be measured densely and used directly as training-free guidance.

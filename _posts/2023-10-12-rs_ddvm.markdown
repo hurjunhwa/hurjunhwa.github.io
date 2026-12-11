@@ -15,3 +15,4 @@ paper: https://arxiv.org/abs/2306.01923
 project: https://diffusion-vision.github.io/
 
 ---
+Generic diffusion models can solve optical flow and depth without task-specific architectures while modeling uncertainty.

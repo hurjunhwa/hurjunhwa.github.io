@@ -14,5 +14,4 @@ paper: https://dl.acm.org/doi/10.1145/3799902.3811181
 project: https://gr3en-relight.github.io/
 code: https://github.com/xyxingx/gr3en
 ---
-
-
+Distilling video relighting models into 3D enables room-scale scene relighting without inverse rendering.

@@ -13,5 +13,4 @@ equal_contribution: True
 venue: "NeurIPS"
 code: https://github.com/42dot/VFDepth
 ---
-
-Our voxel-based approach to surround-view depth estimation improves metric-scale depth accuracy and can synthesize a depth map at arbitrary rotated views.
+Fusing multi-camera features in a unified 3D voxel volume unlocks self-supervised metric-scale depth and novel-view depth synthesis.

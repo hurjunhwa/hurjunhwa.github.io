@@ -14,5 +14,4 @@ paper: https://arxiv.org/abs/2605.12587
 project: https://cvlab-kaist.github.io/TrackCraft3r/
 code: https://github.com/cvlab-kaist/TrackCraft3r
 ---
-
-
+Converting frame-anchored video DiTs to reference-anchored queries brings real-world motion priors to dense 3D tracking.

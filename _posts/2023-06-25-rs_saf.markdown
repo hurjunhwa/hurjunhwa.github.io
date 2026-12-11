@@ -15,5 +15,4 @@ supp: https://openaccess.thecvf.com/content/CVPR2023/supplemental/Huang_Self-Sup
 code: https://autoflow-google.github.io
 
 ---
-Self-supervised AutoFlow learns to generate an optical flow training set through self-supervision on the target domain. 
-
+Replacing ground-truth metrics with self-supervised losses lets AutoFlow synthesize tailored optical flow training sets directly for unlabeled target domains.

@@ -15,3 +15,4 @@ paper: https://openaccess.thecvf.com/content/CVPR2025/papers/Geng_Motion_Prompti
 project: https://motion-prompting.github.io/
 
 ---
+Conditioning video generators on motion trajectories enables fine-grained control beyond text and probes learned physics.

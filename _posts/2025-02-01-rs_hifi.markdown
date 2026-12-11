@@ -15,3 +15,4 @@ paper: https://arxiv.org/abs/2410.11838
 project: https://hifi-diffusion.github.io/
 
 ---
+A single patch-cascaded diffusion model scales generative frame interpolation to high-resolution video with low memory.

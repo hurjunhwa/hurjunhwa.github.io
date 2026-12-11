@@ -14,5 +14,4 @@ paper: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/787.pdf
 project: https://loger-project.github.io/
 code: https://github.com/Junyi42/LoGeR
 ---
-
-
+Hybrid global and sliding-window memory scales feedforward 3D reconstruction to minutes-long videos without post-optimization.

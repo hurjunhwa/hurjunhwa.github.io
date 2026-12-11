@@ -146,8 +146,17 @@ tr.paper-hidden {
 // The one-line paper summary (post.excerpt) renders as <p>. Its default 1em
 // bottom margin counts toward the cell height and pushes the visible text ~7px
 // above the thumbnail's vertical center. Keep the gap above, drop the one below.
+.paper-info p {
+  color: #848C94;
+  transition: color 0.15s ease-out;
+}
+
 .paper-info p:last-child {
   margin-bottom: 0;
+}
+
+tr.paper-row.is-hovered .paper-info p {
+  color: #1C2228;
 }
 
 span.highlight {

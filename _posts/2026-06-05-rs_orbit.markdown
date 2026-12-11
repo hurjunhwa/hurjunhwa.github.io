@@ -14,5 +14,4 @@ paper: https://openaccess.thecvf.com/content/CVPR2026/papers/Sabour_ORBIT_Benchm
 project: https://orbit-sfm.github.io/
 code: https://github.com/google-deepmind/orbit_sfm
 ---
-
-
+Panoramic 360° videos provide reliable ground-truth poses for benchmarking SfM on challenging in-the-wild perspective clips.

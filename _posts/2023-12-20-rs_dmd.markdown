@@ -14,3 +14,4 @@ paper: https://arxiv.org/abs/2312.13252
 project: https://diffusion-vision.github.io/dmd/
 
 ---
+Log-scale depth and FOV conditioning enable a generic diffusion model for zero-shot metric depth.

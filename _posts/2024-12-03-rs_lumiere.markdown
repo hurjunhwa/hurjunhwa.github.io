@@ -14,3 +14,4 @@ paper: https://dl.acm.org/doi/full/10.1145/3680528.3687614
 project: https://lumiere-video.github.io/
 
 ---
+A Space-Time U-Net generates full-length videos in a single pass for globally coherent motion.
