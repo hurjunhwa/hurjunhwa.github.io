@@ -1,0 +1,17 @@
+---
+layout: post
+alias: fl4n
+categories: research
+title: "FL4N: Feed-forward Latent Model for 4D Novel View Synthesis"
+titlelink: https://cvlab-kaist.github.io/FL4N/
+year: 2026
+image: /images/2026/2026_fl4n.jpg
+video_over: /images/2026/2026_fl4n.mp4
+authors: "Eunbeen Hong, Hyeonseo Yu, Honggyu An, Jooho Son, Hyunah Ko, Soowon Son, Chaehyun Kim, Jahyeok Koo, Jisoo Kim, <b>Junhwa Hur</b>†, Seungryong Kim†"
+venue: "Preprint"
+arxiv: https://arxiv.org/abs/2610.35854
+paper: https://arxiv.org/abs/2610.35854
+project: https://cvlab-kaist.github.io/FL4N/
+code: https://github.com/cvlab-kaist/FL4N
+---
+Adding lightweight temporal residuals turns a frozen latent 3D model into a real-time 4D latent NVS model.
