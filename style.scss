@@ -31,6 +31,17 @@ a:hover {
   text-decoration: none;
 }
 
+span.author {
+  white-space: nowrap;
+}
+
+sup.author-dagger {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: 0.25em;
+  margin-left: 0.5px;
+}
+
 a.coauthor {
   color: inherit;
   text-decoration: none;

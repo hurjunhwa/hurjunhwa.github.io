@@ -7,7 +7,7 @@ titlelink: https://ojs.aaai.org/index.php/AAAI/article/view/12276
 year: 2018
 image: /images/2018/2018_unflow_img.jpg
 image_over: /images/2018/2018_unflow_flow.jpg
-authors: "Simon Meister, <b>Junhwa Hur</b> and Stefan Roth"
+authors: "Simon Meister, <b>Junhwa Hur</b>, Stefan Roth"
 venue: "AAAI"
 comment: "Oral presentation"
 arxiv: https://arxiv.org/abs/1711.07837

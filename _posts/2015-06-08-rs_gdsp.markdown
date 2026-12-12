@@ -7,7 +7,7 @@ titlelink: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Hur_
 year: 2015
 image: /images/2015/2015_gdsp.jpg
 image_over: /images/2015/2015_gdsp.gif
-authors: "<b>Junhwa Hur</b>, Hwasup Lim, Changsoo Park, and Sang Chul Ahn"
+authors: "<b>Junhwa Hur</b>, Hwasup Lim, Changsoo Park, Sang Chul Ahn"
 venue: "CVPR"
 paper: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Hur_Generalized_Deformable_Spatial_2015_CVPR_paper.pdf
 supp: http://openaccess.thecvf.com/content_cvpr_2015/supplemental/Hur_Generalized_Deformable_Spatial_2015_CVPR_supplemental.pdf

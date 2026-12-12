@@ -7,7 +7,7 @@ titlelink: https://openaccess.thecvf.com/content/CVPR2021/papers/Hur_Self-Superv
 year: 2021
 image: /images/2021/2021_multimonosf.jpg
 image_over: /images/2021/2021_multimonosf.gif
-authors: "<b>Junhwa Hur</b> and Stefan Roth"
+authors: "<b>Junhwa Hur</b>, Stefan Roth"
 venue: "CVPR"
 arxiv: https://arxiv.org/abs/2105.02216
 code: https://github.com/visinf/multi-mono-sf

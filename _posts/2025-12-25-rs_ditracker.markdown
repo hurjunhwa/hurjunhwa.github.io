@@ -7,7 +7,7 @@ titlelink: https://cvlab-kaist.github.io/DiTracker/
 year: 2025
 image: /images/2025/2025_ditracker.jpg
 video_over: /images/2025/2025_ditracker.mp4
-authors: "Soowon Son, Honggyu An, Jisu Nam, Hyunah Ko, Chaehyun Kim, Dahyun Chung, Siyoon Jin, Jung Yi, <b>Junhwa Hur</b>, Seungryong Kim"
+authors: "Soowon Son, Honggyu An, Jisu Nam, Hyunah Ko, Chaehyun Kim, Dahyun Chung, Siyoon Jin, Jung Yi, <b>Junhwa Hur</b>†, Seungryong Kim†"
 venue: "Preprint"
 arxiv: https://arxiv.org/abs/2512.20606
 paper: https://arxiv.org/abs/2512.20606

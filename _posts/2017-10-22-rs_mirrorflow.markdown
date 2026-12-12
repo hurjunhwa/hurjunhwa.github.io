@@ -7,7 +7,7 @@ titlelink: http://openaccess.thecvf.com/content_ICCV_2017/papers/Hur_MirrorFlow_
 year: 2017
 image: /images/2017/2017_mirrorflow.png
 image_over: /images/2017/2017_mirrorflow_occ.png
-authors: "<b>Junhwa Hur</b> and Stefan Roth"
+authors: "<b>Junhwa Hur</b>, Stefan Roth"
 venue: "ICCV"
 arxiv: https://arxiv.org/abs/1708.05355
 code: https://bitbucket.org/visinf/projects-2017-mirrorflow

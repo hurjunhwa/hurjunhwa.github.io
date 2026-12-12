@@ -7,7 +7,7 @@ titlelink: https://arxiv.org/abs/2004.02853
 year: 2020
 image: /images/2020/2020_mhm.jpg
 image_over: /images/2020/2020_mhm.jpg
-authors: "<b>Junhwa Hur</b> and Stefan Roth"
+authors: "<b>Junhwa Hur</b>, Stefan Roth"
 venue: "Modelling Human Motion, N. Noceti, A. Sciutti and F. Rea, Eds., Springer"
 arxiv: https://arxiv.org/abs/2004.02853
 paper: https://link.springer.com/chapter/10.1007/978-3-030-46732-6_7

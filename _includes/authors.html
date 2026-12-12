@@ -1,6 +1,7 @@
 {%- assign comma_parts = include.authors | split: ", " -%}
 {%- for comma_part in comma_parts -%}
-  {%- unless forloop.first -%}{{- ", " -}}{%- endunless -%}
+  {%- assign is_last_comma = forloop.last -%}
+  {%- unless forloop.first -%}{{- " " -}}{%- endunless -%}
   {%- assign and_parts = comma_part | split: " and " -%}
   {%- for raw_author in and_parts -%}
     {%- unless forloop.first -%}{{- " and " -}}{%- endunless -%}
@@ -20,12 +21,11 @@
     {%- else -%}
       {%- assign clean_name = token -%}
     {%- endif -%}
-    {%- assign author_url = site.data.coauthors[clean_name] -%}
-    {{- prefix -}}
-    {%- if author_url and author_url != "" -%}
-      <a class="coauthor" href="{{ author_url }}">{{ clean_name }}</a>{{- suffix -}}
-    {%- else -%}
-      {{- token -}}
+    {%- assign trailing_comma = "" -%}
+    {%- if forloop.last and is_last_comma == false -%}
+      {%- assign trailing_comma = "," -%}
     {%- endif -%}
+    {%- assign author_url = site.data.coauthors[clean_name] -%}
+    {{- prefix -}}<span class="author">{%- if author_url and author_url != "" -%}<a class="coauthor" href="{{ author_url }}">{{ clean_name }}</a>{%- else -%}{{- clean_name -}}{%- endif -%}{%- if suffix == "†" -%}<sup class="author-dagger">†</sup>{%- else -%}{{- suffix -}}{%- endif -%}{{- trailing_comma -}}</span>
   {%- endfor -%}
 {%- endfor -%}
